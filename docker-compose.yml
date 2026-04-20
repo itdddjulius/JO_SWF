@@ -1,0 +1,11 @@
+services:
+  swf-html-generator:
+    build: .
+    container_name: swf-html-generator
+    environment:
+      HEADLESS_MODE: "1"
+      SWF_PATH: /workspace/input/sample.swf
+      OUTPUT_DIR: /workspace/output
+    volumes:
+      - ./workspace/input:/workspace/input
+      - ./workspace/output:/workspace/output
